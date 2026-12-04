@@ -1,0 +1,9 @@
+url_path,views_total,views_unique
+/weanalyze/workcell,2,2
+/weanalyze/workcell/releases,2,2
+/weanalyze/workcell/actions/workflows/release.yml,1,1
+/weanalyze/workcell/blob/main/README.md,1,1
+/weanalyze/workcell/commits/main/README.md,1,1
+/weanalyze/workcell/issues/1,1,1
+/weanalyze/workcell/issues/55,1,1
+/weanalyze/workcell/pulls,1,1
