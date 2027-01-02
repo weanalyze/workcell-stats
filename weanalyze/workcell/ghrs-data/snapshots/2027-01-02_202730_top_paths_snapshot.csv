@@ -1,0 +1,11 @@
+url_path,views_total,views_unique
+/weanalyze/workcell,2,2
+/weanalyze/workcell/blob/aecfed15b8507068451147a9692844ad8e6793de/workcell/__init__.py,2,2
+/weanalyze/workcell/blob/main/workcell/core/routes.py,2,2
+/weanalyze/workcell/issues/55,2,2
+/weanalyze/workcell/actions/workflows/release.yml,1,1
+/weanalyze/workcell/blob/2f9d9364746c95ccb536c21afacc53726c9c43d1/examples/showcase_components/app.py,1,1
+/weanalyze/workcell/blob/8184c1c591349c558c118494857a18790fdbcf91/examples/hello_workcell/app.py,1,1
+/weanalyze/workcell/blob/9985135b38b23dc6af90bdc8cecdd289bf2f466b/workcell/__init__.py,1,1
+/weanalyze/workcell/blob/main/LICENSE,1,1
+/weanalyze/workcell/blob/main/README_zh-hans.md,1,1
